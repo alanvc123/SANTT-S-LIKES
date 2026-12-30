@@ -1,4 +1,4 @@
-# FF Likes Comunidade
+# SANTT'S Likes Comunidade
 
 Painel funcional para registrar solicitações comunitárias, aplicar intervalo de 2 horas por ID e exibir ranking de apoios comunitários.
 

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>FF Likes — Comunidade</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#"><span class="brand-mark">FF</span><span>LIKES <small>COMUNIDADE</small></span></a>
+    <span class="status"><i></i> PAINEL ONLINE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">PAINEL DE INTERAÇÃO</div>
+      <h1>Seu ID. Sua comunidade.<br><em>Mais reconhecimento.</em></h1>
+      <p>Registre uma solicitação comunitária e acompanhe os jogadores no ranking.</p>
+      <div class="notice"><b>Importante:</b> este painel registra solicitações e métricas da comunidade. Ele não envia nem adiciona likes dentro do Free Fire.</div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><div><span class="step">01 / SOLICITAÇÃO</span><h2>Solicitar apoio</h2></div><span class="pill">LIMITE: 1 A CADA 2H</span></div>
+      <form id="requestForm">
+        <label for="playerId">ID do Free Fire</label>
+        <input id="playerId" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="Digite seu ID (somente números)" required>
+        <label for="nickname">Apelido <small>(opcional)</small></label>
+        <input id="nickname" maxlength="24" autocomplete="off" placeholder="Como quer aparecer no ranking">
+        <button type="submit" id="submitBtn">Solicitar 200 likes <span>→</span></button>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+      </form>
+      <div class="fine">A solicitação é registrada no painel. O número 200 representa a quantidade solicitada, não uma entrega confirmada no jogo.</div>
+    </section>
+
+    <section class="ranking">
+      <div class="ranking-head"><div><span class="step">02 / COMUNIDADE</span><h2>Ranking de apoio</h2></div><button class="refresh" id="refresh">↻ Atualizar</button></div>
+      <div id="rankingList" class="ranking-list"><div class="empty">Carregando ranking…</div></div>
+    </section>
+  </main>
+  <footer>FF LIKES COMUNIDADE <span>•</span> Projeto independente, sem vínculo oficial com a Garena.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
